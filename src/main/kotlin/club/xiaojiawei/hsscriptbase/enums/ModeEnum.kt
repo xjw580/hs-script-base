@@ -26,6 +26,7 @@ enum class ModeEnum(val comment: String) {
     FRIENDLY("友谊赛界面"),
     TAVERN_BRAWL("乱斗界面"),
     LUCKY_DRAW("抽奖界面"),
+    JOURNAL("旅途界面"),
     ;
 
     var modeStrategy: ModeStrategy<*>? = null
